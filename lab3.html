@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task 3</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: white;
+      font-family: Arial, sans-serif;
+      box-sizing: border-box;
+    }
+    .header {
+      width: 100%;
+      background: green;
+      color: white;
+      text-align: center;
+      font-size: 28px;
+      padding: 7px 0 5px 0;
+      font-family: Arial, sans-serif;
+    }
+    .centercontainer {
+      margin: 0 auto;
+      max-width: 700px; 
+      width: 90%;        
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+    }
+    .sidebar {
+      background: red;
+      width: 20px;
+      min-width: 160px;
+      padding: 32px 32px 0 32px;
+      font-size: 18px;
+      height: 100vh;
+    }
+    .nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0 0 0 16px;
+    }
+    .nav-list li {
+      margin-bottom: 14px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .nav-list a {
+      color: white;
+      text-decoration: underline;
+      font-family: inherit;
+      padding: 2px 2px 2px 2px;
+      display: inline-block;
+    }
+    .nav-list a:hover {
+      background: green;
+      color: white;
+      border-radius: 0;
+    }
+    .main {
+      flex: 1;
+      padding: 32px 0 0 30px;
+      background: white;
+      max-width: 700px;
+    }
+    .main p {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+      line-height: 1.32;
+      margin-top: 0;
+      text-align: justify;
+    }
+    .main .red {
+      color: red;
+      font-size: 20px;  
+      font-family: Arial, sans-serif;
+      vertical-align: middle;
+      vertical-align: baseline;
+    }
+    .footer {
+      background: black;
+      width: 100%;
+      color: white;
+      text-align: center;
+      font-size: 18px;
+      font-family: Arial, sans-serif;
+      left: 0;
+      bottom: 0;
+      padding: 7px 0 5px 0;
+      letter-spacing: 1px;
+    }
+    ::selection {
+      background: green;
+      color: white;
+    }
+    ::-moz-selection {
+      background: green;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">Header</div>
+  <div class="centercontainer">
+    <nav class="sidebar">
+      <ul class="nav-list">
+        <li><a href="#">Main page</a></li>
+        <li><a href="#">Secondary page</a></li>
+        <li><a href="#">Some other page</a></li>
+        <li><a href="#">More pages to the god of pages</a></li>
+        <li><a href="#">The last page</a></li>
+      </ul>
+    </nav>
+    <div class="main">
+      <p>
+        <span class="red">L</span>orem ipsum dolor sit amet, consectetur adipisicing elit. Ratione eos iusto provident nihil, laboriosam esse ab minima est, in sit enim officia sunt sapiente vitae illo, dolorem! Sint debitis nesciunt ducimus ab magnam necessitatibus asperiores enim voluptate, dolores reiciendis iure. Nisi odio in consectetur inventore enim quasi ipsam velit eius eligendi quis eaque iusto suscipit quod accusamus temporibus molestiae, facere, laborum quos, rem repellat earum error expedita consequatur. Illum eos, debitis distinctio porro maiores velit quia accusantium quae voluptatem quidem minima, facilis impedit ut. Odio praesentium ea itaque voluptates numquam consectetur temporibus facilis qui magni velit laborum dicta earum beatae laudantium voluptatem sed deleniti dolores alias atque, repudiandae unde. Mollitia molestiae dolore tenetur, rem illum eveniet ratione, laboriosam repudiandae inventore expedita veniam asperiores non excepturi suscipit quod corrupti. Laborum debitis eveniet maxime vitae aliquid nulla sit fugiat voluptatem, soluta laudantium ad voluptatum in vel non sequi labore. Culpa autem, corporis, nobis cupiditate laboriosam numquam, itaque natus aperiam ut deserunt adipisci magni debitis fugit eum temporibus voluptatum ipsam rem commodi. Autem aliquam dolorem earum. Beatae reiciendis incidunt molestiae soluta earum, expedita odit tempora vel eveniet provident ab aut vero dolor assumenda, minus quia saepe nulla a id. Quia corrupti, non velit!
+      </p>
+    </div>
+  </div>
+  <div class="footer">Footer</div>
+</body>
+</html>
